@@ -1,0 +1,18 @@
+{
+  "name": "veracity-ui",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "axios": "^1.6.0",
+    "react-force-graph-2d": "^1.25.0",
+    "framer-motion": "^10.0.0"
+  }
+}
